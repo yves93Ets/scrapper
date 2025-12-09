@@ -1,0 +1,11 @@
+{
+    "name": "scrapers",
+    "version": "1.0.0",
+    "type": "module",
+    "dependencies": {
+        "@price-tracker/db": "*",
+        "@price-tracker/matching": "*",
+        "playwright": "^1.40.0",
+        "dotenv": "^16.3.1"
+    }
+}
